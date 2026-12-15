@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Awesome AI Finance</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1160px;padding:5vw 24px;background:#101b22;color:#eff8f6;font:16px/1.6 system-ui}header,nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}header{justify-content:space-between}small,header{color:#74e1bb;font:13px monospace;letter-spacing:1px}h1{font-size:clamp(34px,6vw,74px);letter-spacing:-.05em;margin:24px 0}input,button,a{background:#182930;color:inherit;border:1px solid #365058;border-radius:10px;padding:9px 14px;font:inherit}button{cursor:pointer}button.on,button:hover{background:#86ecc7;color:#10242a}input{width:100%;padding:16px;margin-bottom:18px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}a{padding:22px;text-decoration:none}a:hover{border-color:#74e1bb}b{display:block;font-size:21px;margin:12px 0 6px}p,span{color:#b7cbd0}
+</style><header>AF / RESOURCE LIBRARY <button id=lang>English</button></header><h1>Awesome AI Finance</h1><input type=search id=q><nav></nav><p></p><main></main>
+<script>
+const [groups,data]=/*DATA*/, $=s=>document.querySelector(s)
+let l=0,c=-1
+function draw(){
+document.documentElement.lang=l?'en':'zh-CN'
+$('#lang').textContent=l?'中文':'English'
+$('#q').placeholder=l?'Search tools or tasks…':'搜索工具或任务，如 发票、年报、SQL'
+$('nav').replaceChildren(...['全部|All',...groups].map((g,i)=>{let b=document.createElement('button');b.textContent=g.split('|')[l];b.className=c===i-1?'on':'';b.onclick=()=>{c=i-1;draw()};return b}))
+let hits=data.filter(r=>(c<0||r[4]===c)&&(r.join(' ')+groups[r[4]]).toLowerCase().includes($('#q').value.trim().toLowerCase()))
+$('p').textContent=hits.length+' / '+data.length+(l?' resources':' 个资源')
+$('main').replaceChildren(...hits.map(r=>{let a=document.createElement('a');a.href='https://github.com/'+r[0];a.target='_blank';a.rel='noopener';for(let [tag,s] of [['small',groups[r[4]].split('|')[l]],['b',r[1]+' ↗'],['span',r[2+l]]]){let e=document.createElement(tag);e.textContent=s;a.append(e)}return a}))
+}
+$('#lang').onclick=()=>{l=1-l;draw()};$('#q').oninput=draw;draw()
+</script>
