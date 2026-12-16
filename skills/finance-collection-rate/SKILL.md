@@ -12,6 +12,8 @@ description: "Use for collection rate analysis (到期回款率) using paidAgain
 
 ## Example · 自测
 
+![到期回款率 · collection rate](example.svg)
+
 paidAgainstDue=75, due=100 → 0.75
 
 ## English

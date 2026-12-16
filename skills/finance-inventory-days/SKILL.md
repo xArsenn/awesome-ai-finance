@@ -12,6 +12,8 @@ description: "Use for inventory days analysis (存货周转天数) using avgStoc
 
 ## Example · 自测
 
+![存货周转天数 · inventory days](example.svg)
+
 avgStockValue=50, days=90, cogs=150 → 30
 
 ## English

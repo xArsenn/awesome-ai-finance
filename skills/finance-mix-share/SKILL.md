@@ -12,6 +12,8 @@ description: "Use for mix share analysis (产品收入占比) using productSales
 
 ## Example · 自测
 
+![产品收入占比 · mix share](example.svg)
+
 productSales=60, totalSales=200 → 0.3
 
 ## English

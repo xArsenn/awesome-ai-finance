@@ -12,6 +12,8 @@ description: "Use for flex budget analysis (弹性预算) using fixedCost, unitC
 
 ## Example · 自测
 
+![弹性预算 · flex budget](example.svg)
+
 fixedCost=200, unitCost=5, actualUnits=60 → 500
 
 ## English

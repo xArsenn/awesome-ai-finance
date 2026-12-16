@@ -12,6 +12,8 @@ description: "Use for close progress analysis (月结完成率) using approvedTa
 
 ## Example · 自测
 
+![月结完成率 · close progress](example.svg)
+
 approvedTasks=18, requiredTasks=24 → 0.75
 
 ## English

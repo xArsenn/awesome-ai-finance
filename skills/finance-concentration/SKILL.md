@@ -12,6 +12,8 @@ description: "Use for concentration analysis (头部客户集中度) using topFi
 
 ## Example · 自测
 
+![头部客户集中度 · concentration](example.svg)
+
 topFiveSales=120, totalSales=400 → 0.3
 
 ## English

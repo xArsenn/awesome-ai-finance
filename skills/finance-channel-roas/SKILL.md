@@ -12,6 +12,8 @@ description: "Use for channel roas analysis (广告收入回报) using attribute
 
 ## Example · 自测
 
+![广告收入回报 · channel roas](example.svg)
+
 attributedSales=1200, adSpend=300 → 4
 
 ## English

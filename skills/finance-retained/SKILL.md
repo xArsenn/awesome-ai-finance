@@ -12,6 +12,8 @@ description: "Use for retained analysis (留存收益变动差额) using closing
 
 ## Example · 自测
 
+![留存收益变动差额 · retained](example.svg)
+
 closing=140, opening=100, netProfit=50, dividends=10, otherChange=0 → 0
 
 ## English

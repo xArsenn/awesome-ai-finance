@@ -12,6 +12,8 @@ description: "Use for mrr roll analysis (月经常性收入滚动) using opening
 
 ## Example · 自测
 
+![月经常性收入滚动 · mrr roll](example.svg)
+
 opening=100, newMrr=20, expansion=10, contraction=5, churn=8 → 117
 
 ## English

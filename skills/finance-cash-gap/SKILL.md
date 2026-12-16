@@ -12,6 +12,8 @@ description: "Use for cash gap analysis (现金缺口) using reserve, projectedC
 
 ## Example · 自测
 
+![现金缺口 · cash gap](example.svg)
+
 reserve=30, projectedCash=15 → 15
 
 ## English

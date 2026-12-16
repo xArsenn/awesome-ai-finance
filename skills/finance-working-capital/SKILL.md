@@ -12,6 +12,8 @@ description: "Use for working capital analysis (营运资本) using currentAsset
 
 ## Example · 自测
 
+![营运资本 · working capital](example.svg)
+
 currentAssets=120, currentLiabilities=80 → 40
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for statement gap analysis (往来函证差异) using ledger, 
 
 ## Example · 自测
 
+![往来函证差异 · statement gap](example.svg)
+
 ledger=105, confirmed=100 → 5
 
 ## English

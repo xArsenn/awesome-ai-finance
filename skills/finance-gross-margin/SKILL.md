@@ -12,6 +12,8 @@ description: "Use for gross margin analysis (毛利率) using netSales, cogs. Ca
 
 ## Example · 自测
 
+![毛利率 · gross margin](example.svg)
+
 netSales=100, cogs=60 → 0.4
 
 ## English

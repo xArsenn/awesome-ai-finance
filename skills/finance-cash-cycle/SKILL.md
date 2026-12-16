@@ -12,6 +12,8 @@ description: "Use for cash cycle analysis (现金转换周期) using inventoryDa
 
 ## Example · 自测
 
+![现金转换周期 · cash cycle](example.svg)
+
 inventoryDays=60, collectionDays=40, payableDays=30 → 70
 
 ## English

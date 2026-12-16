@@ -12,6 +12,8 @@ description: "Use for target units analysis (目标利润销量) using fixedCost
 
 ## Example · 自测
 
+![目标利润销量 · target units](example.svg)
+
 fixedCosts=100, targetProfit=50, unitContribution=5 → 30
 
 ## English

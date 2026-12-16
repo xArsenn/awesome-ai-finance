@@ -12,6 +12,8 @@ description: "Use for inventory turn analysis (存货周转次数) using cogs, a
 
 ## Example · 自测
 
+![存货周转次数 · inventory turn](example.svg)
+
 cogs=300, avgStockValue=60 → 5
 
 ## English

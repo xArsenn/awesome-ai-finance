@@ -12,6 +12,8 @@ description: "Use for fx bridge analysis (外币余额折算变动) using foreig
 
 ## Example · 自测
 
+![外币余额折算变动 · fx bridge](example.svg)
+
 foreignBalance=100, closingRate=7.2, bookRate=7.1 → 10
 
 ## English

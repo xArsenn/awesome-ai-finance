@@ -12,6 +12,8 @@ description: "Use for nrr analysis (净收入留存) using opening, expansion, c
 
 ## Example · 自测
 
+![净收入留存 · nrr](example.svg)
+
 opening=100, expansion=20, contraction=5, churn=10 → 1.05
 
 ## English

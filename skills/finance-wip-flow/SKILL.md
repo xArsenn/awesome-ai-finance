@@ -12,6 +12,8 @@ description: "Use for wip flow analysis (完工转出成本) using openingWip, a
 
 ## Example · 自测
 
+![完工转出成本 · wip flow](example.svg)
+
 openingWip=100, addedCosts=500, endingWip=80 → 520
 
 ## English

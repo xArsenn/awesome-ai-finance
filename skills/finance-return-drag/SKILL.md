@@ -12,6 +12,8 @@ description: "Use for return drag analysis (退货侵蚀率) using returns, gros
 
 ## Example · 自测
 
+![退货侵蚀率 · return drag](example.svg)
+
 returns=5, grossSales=100 → 0.05
 
 ## English

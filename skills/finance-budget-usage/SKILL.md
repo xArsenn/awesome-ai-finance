@@ -12,6 +12,8 @@ description: "Use for budget usage analysis (预算执行率) using spend, budge
 
 ## Example · 自测
 
+![预算执行率 · budget usage](example.svg)
+
 spend=90, budget=120 → 0.75
 
 ## English

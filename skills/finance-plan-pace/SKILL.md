@@ -12,6 +12,8 @@ description: "Use for plan pace analysis (剩余每月任务) using annualTarget
 
 ## Example · 自测
 
+![剩余每月任务 · plan pace](example.svg)
+
 annualTarget=120, ytd=75, monthsLeft=3 → 15
 
 ## English

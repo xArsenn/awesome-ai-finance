@@ -12,6 +12,8 @@ description: "Use for order value analysis (客单价) using netSales, orders. C
 
 ## Example · 自测
 
+![客单价 · order value](example.svg)
+
 netSales=900, orders=30 → 30
 
 ## English

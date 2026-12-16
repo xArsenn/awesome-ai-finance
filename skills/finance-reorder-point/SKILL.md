@@ -12,6 +12,8 @@ description: "Use for reorder point analysis (补货触发量) using dailyDemand
 
 ## Example · 自测
 
+![补货触发量 · reorder point](example.svg)
+
 dailyDemand=5, leadDays=7, safetyStock=10 → 45
 
 ## English

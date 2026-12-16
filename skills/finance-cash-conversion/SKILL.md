@@ -12,6 +12,8 @@ description: "Use for cash conversion analysis (经营现金利润比) using ope
 
 ## Example · 自测
 
+![经营现金利润比 · cash conversion](example.svg)
+
 operatingCash=90, netIncome=60 → 1.5
 
 ## English

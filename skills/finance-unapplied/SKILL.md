@@ -12,6 +12,8 @@ description: "Use for unapplied analysis (未分配收款) using received, appli
 
 ## Example · 自测
 
+![未分配收款 · unapplied](example.svg)
+
 received=100, applied=70, refunded=5 → 25
 
 ## English

@@ -1,3 +1,5 @@
+![Research notebook](../notebook.png)
+
 # Finance Skills · 财务技能
 
 Each folder works independently. Copy one folder into ~/.codex/skills/ and start a new session, or paste its instructions into your assistant. Use dummy data first.
@@ -5,6 +7,8 @@ Each folder works independently. Copy one folder into ~/.codex/skills/ and start
 将所需子目录复制到 ~/.codex/skills/ 后开启新会话，也可直接复制指令。示例：用 $finance-spend-gap 分析本月费用，spend=120，budget=100，单位万元。
 
 Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金额和数量采用一致单位。
+
+<a id="field-0"></a>
 
 ## 预算与差异 · Budget variance
 - [费用超支 · spend gap](finance-spend-gap/SKILL.md) — 核实追加预算生效日期
@@ -23,6 +27,8 @@ Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金
 - [同比增长 · yoy growth](finance-yoy-growth/SKILL.md) — 上年非正时只报告金额变化
 - [剩余每月任务 · plan pace](finance-plan-pace/SKILL.md) — 标注均摊假设并排除已结月份
 
+<a id="field-1"></a>
+
 ## 盈利与定价 · Profitability
 - [毛利率 · gross margin](finance-gross-margin/SKILL.md) — 核对运费是否计入销售成本
 - [营业利润率 · operating margin](finance-operating-margin/SKILL.md) — 标记一次性经营项目
@@ -39,6 +45,8 @@ Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金
 - [利润桥残差 · profit bridge](finance-profit-bridge/SKILL.md) — 追查其他损益及税费变化
 - [毛利率基点变化 · margin bps](finance-margin-bps/SKILL.md) — 输出基点且输入用小数
 - [目标利润销量 · target units](finance-target-units/SKILL.md) — 贡献须为正并检查产能上限
+
+<a id="field-2"></a>
 
 ## 现金与偿债 · Cash and liquidity
 - [期末现金 · cash close](finance-cash-close/SKILL.md) — 剔除账户间互转
@@ -57,6 +65,8 @@ Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金
 - [现金转换周期 · cash cycle](finance-cash-cycle/SKILL.md) — 三项周转天数采用同一期间
 - [现金流勾稽 · cash recon](finance-cash-recon/SKILL.md) — 使用带符号净流量并核查汇率影响
 
+<a id="field-3"></a>
+
 ## 应收与应付 · Receivables and payables
 - [应收周转天数 · dso](finance-dso/SKILL.md) — 信用销售剔除现销
 - [应付周转天数 · dpo](finance-dpo/SKILL.md) — 赊购额与应付款含税口径一致
@@ -73,6 +83,8 @@ Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金
 - [信用额度余量 · customer limit](finance-customer-limit/SKILL.md) — 在途订单剔除已开票部分
 - [争议款占比 · dispute rate](finance-dispute-rate/SKILL.md) — 核实争议部分而非整张发票
 - [往来函证差异 · statement gap](finance-statement-gap/SKILL.md) — 统一双方余额方向与截止日
+
+<a id="field-4"></a>
 
 ## 库存与生产 · Inventory and production
 - [库存结余 · stock roll](finance-stock-roll/SKILL.md) — 报废不得重复计入领用
@@ -91,6 +103,8 @@ Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金
 - [完工转出成本 · wip flow](finance-wip-flow/SKILL.md) — 检查在制品结转截止
 - [制造费用分配差额 · absorption](finance-absorption/SKILL.md) — 正值表示少分配
 
+<a id="field-5"></a>
+
 ## 客户与订阅 · Customer economics
 - [月经常性收入滚动 · mrr roll](finance-mrr-roll/SKILL.md) — 排除一次性实施费
 - [年化订阅规模 · arr run](finance-arr-run/SKILL.md) — 注明当前月外推假设
@@ -107,6 +121,8 @@ Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金
 - [加权商机金额 · weighted pipeline](finance-weighted-pipeline/SKILL.md) — 概率限制在零到一并按商机汇总
 - [广告收入回报 · channel roas](finance-channel-roas/SKILL.md) — 核查多渠道重复归因
 - [头部客户集中度 · concentration](finance-concentration/SKILL.md) — 合并同一集团后排序
+
+<a id="field-6"></a>
 
 ## 月结与核验 · Close and controls
 - [试算平衡 · trial balance](finance-trial-balance/SKILL.md) — 按主体币种分组查找不平凭证

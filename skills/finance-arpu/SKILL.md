@@ -12,6 +12,8 @@ description: "Use for arpu analysis (每用户收入) using revenue, avgUsers. C
 
 ## Example · 自测
 
+![每用户收入 · arpu](example.svg)
+
 revenue=600, avgUsers=150 → 4
 
 ## English

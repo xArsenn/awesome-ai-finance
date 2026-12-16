@@ -12,6 +12,8 @@ description: "Use for balance check analysis (资产负债勾稽) using assets, 
 
 ## Example · 自测
 
+![资产负债勾稽 · balance check](example.svg)
+
 assets=500, liabilities=300, equity=200 → 0
 
 ## English

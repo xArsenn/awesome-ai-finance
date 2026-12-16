@@ -12,6 +12,8 @@ description: "Use for target price analysis (目标毛利定价) using cost, mar
 
 ## Example · 自测
 
+![目标毛利定价 · target price](example.svg)
+
 cost=60, margin=0.25 → 80
 
 ## English

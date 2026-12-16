@@ -12,6 +12,8 @@ description: "Use for aging tail analysis (长账龄占比) using over90, overdu
 
 ## Example · 自测
 
+![长账龄占比 · aging tail](example.svg)
+
 over90=15, overdue=60 → 0.25
 
 ## English

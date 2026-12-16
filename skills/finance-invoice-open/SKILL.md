@@ -12,6 +12,8 @@ description: "Use for invoice open analysis (发票未清金额) using invoice, 
 
 ## Example · 自测
 
+![发票未清金额 · invoice open](example.svg)
+
 invoice=100, paid=60, creditNote=15 → 25
 
 ## English

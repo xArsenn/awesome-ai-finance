@@ -12,6 +12,8 @@ description: "Use for stock cover analysis (可售覆盖天数) using available,
 
 ## Example · 自测
 
+![可售覆盖天数 · stock cover](example.svg)
+
 available=80, dailyDemand=4 → 20
 
 ## English

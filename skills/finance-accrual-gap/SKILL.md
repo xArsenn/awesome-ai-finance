@@ -12,6 +12,8 @@ description: "Use for accrual gap analysis (暂估冲回差异) using invoice, a
 
 ## Example · 自测
 
+![暂估冲回差异 · accrual gap](example.svg)
+
 invoice=115, accrued=100 → 15
 
 ## English

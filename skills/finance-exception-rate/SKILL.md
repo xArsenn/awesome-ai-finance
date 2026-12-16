@@ -12,6 +12,8 @@ description: "Use for exception rate analysis (抽样异常率) using flagged, t
 
 ## Example · 自测
 
+![抽样异常率 · exception rate](example.svg)
+
 flagged=3, tested=60 → 0.05
 
 ## English

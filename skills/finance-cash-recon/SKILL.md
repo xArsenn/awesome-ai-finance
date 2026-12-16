@@ -12,6 +12,8 @@ description: "Use for cash recon analysis (现金流勾稽) using closing, openi
 
 ## Example · 自测
 
+![现金流勾稽 · cash recon](example.svg)
+
 closing=150, opening=100, operating=80, investing=-40, financing=8, fx=2 → 0
 
 ## English

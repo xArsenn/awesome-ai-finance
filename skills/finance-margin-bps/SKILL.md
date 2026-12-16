@@ -12,6 +12,8 @@ description: "Use for margin bps analysis (毛利率基点变化) using margin, 
 
 ## Example · 自测
 
+![毛利率基点变化 · margin bps](example.svg)
+
 margin=0.32, baseMargin=0.3 → 200
 
 ## English

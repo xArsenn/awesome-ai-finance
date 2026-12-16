@@ -12,6 +12,8 @@ description: "Use for debt service analysis (本息覆盖) using cashForDebt, pr
 
 ## Example · 自测
 
+![本息覆盖 · debt service](example.svg)
+
 cashForDebt=120, principalDue=80, interestDue=20 → 1.2
 
 ## English

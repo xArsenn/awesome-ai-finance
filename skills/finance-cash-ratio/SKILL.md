@@ -12,6 +12,8 @@ description: "Use for cash ratio analysis (现金比率) using cashEquivalents, 
 
 ## Example · 自测
 
+![现金比率 · cash ratio](example.svg)
+
 cashEquivalents=40, currentLiabilities=100 → 0.4
 
 ## English

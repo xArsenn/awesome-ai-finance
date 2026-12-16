@@ -12,6 +12,8 @@ description: "Use for scrap rate analysis (废品率) using scrapUnits, processe
 
 ## Example · 自测
 
+![废品率 · scrap rate](example.svg)
+
 scrapUnits=4, processed=200 → 0.02
 
 ## English

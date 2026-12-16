@@ -12,6 +12,8 @@ description: "Use for supplier credit analysis (供应商预付余额) using pre
 
 ## Example · 自测
 
+![供应商预付余额 · supplier credit](example.svg)
+
 prepaid=90, offsets=40, refunds=10 → 40
 
 ## English

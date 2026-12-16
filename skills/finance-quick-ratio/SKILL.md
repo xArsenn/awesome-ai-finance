@@ -12,6 +12,8 @@ description: "Use for quick ratio analysis (速动比率) using cash, securities
 
 ## Example · 自测
 
+![速动比率 · quick ratio](example.svg)
+
 cash=20, securities=10, netReceivables=50, currentLiabilities=100 → 0.8
 
 ## English

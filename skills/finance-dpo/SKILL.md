@@ -12,6 +12,8 @@ description: "Use for dpo analysis (应付周转天数) using avgAP, days, credi
 
 ## Example · 自测
 
+![应付周转天数 · dpo](example.svg)
+
 avgAP=60, days=90, creditPurchases=180 → 30
 
 ## English

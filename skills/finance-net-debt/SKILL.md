@@ -12,6 +12,8 @@ description: "Use for net debt analysis (净债务) using interestDebt, availabl
 
 ## Example · 自测
 
+![净债务 · net debt](example.svg)
+
 interestDebt=250, availableCash=90 → 160
 
 ## English

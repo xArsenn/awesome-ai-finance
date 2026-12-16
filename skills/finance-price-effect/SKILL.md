@@ -12,6 +12,8 @@ description: "Use for price effect analysis (售价影响) using price, basePric
 
 ## Example · 自测
 
+![售价影响 · price effect](example.svg)
+
 price=12, basePrice=10, units=40 → 80
 
 ## English

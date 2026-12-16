@@ -12,6 +12,8 @@ description: "Use for slow stock analysis (呆滞库存占比) using slowValue, 
 
 ## Example · 自测
 
+![呆滞库存占比 · slow stock](example.svg)
+
 slowValue=25, stockValue=200 → 0.125
 
 ## English

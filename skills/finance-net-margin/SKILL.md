@@ -12,6 +12,8 @@ description: "Use for net margin analysis (净利率) using netIncome, revenue. 
 
 ## Example · 自测
 
+![净利率 · net margin](example.svg)
+
 netIncome=8, revenue=100 → 0.08
 
 ## English

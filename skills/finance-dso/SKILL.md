@@ -12,6 +12,8 @@ description: "Use for dso analysis (应收周转天数) using avgAR, days, credi
 
 ## Example · 自测
 
+![应收周转天数 · dso](example.svg)
+
 avgAR=40, days=90, creditSales=200 → 18
 
 ## English

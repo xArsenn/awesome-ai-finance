@@ -12,6 +12,8 @@ description: "Use for runway analysis (现金可用月数) using unrestrictedCas
 
 ## Example · 自测
 
+![现金可用月数 · runway](example.svg)
+
 unrestrictedCash=120, monthlyBurn=20 → 6
 
 ## English

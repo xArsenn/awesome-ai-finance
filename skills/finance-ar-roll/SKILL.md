@@ -12,6 +12,8 @@ description: "Use for ar roll analysis (应收滚动) using opening, invoiced, c
 
 ## Example · 自测
 
+![应收滚动 · ar roll](example.svg)
+
 opening=80, invoiced=60, collected=30, credits=5, writeoffs=2 → 103
 
 ## English

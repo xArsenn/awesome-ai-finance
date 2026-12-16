@@ -12,6 +12,8 @@ description: "Use for asset book analysis (固定资产账面净额) using cost,
 
 ## Example · 自测
 
+![固定资产账面净额 · asset book](example.svg)
+
 cost=900, accumDep=300, impairment=50 → 550
 
 ## English

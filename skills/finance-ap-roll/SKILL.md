@@ -12,6 +12,8 @@ description: "Use for ap roll analysis (应付滚动) using opening, bills, paid
 
 ## Example · 自测
 
+![应付滚动 · ap roll](example.svg)
+
 opening=50, bills=60, paid=40, debitNotes=5 → 65
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for yoy growth analysis (同比增长) using current, priorYea
 
 ## Example · 自测
 
+![同比增长 · yoy growth](example.svg)
+
 current=120, priorYear=100 → 0.2
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for overdue share analysis (逾期占比) using overdue, recei
 
 ## Example · 自测
 
+![逾期占比 · overdue share](example.svg)
+
 overdue=20, receivables=80 → 0.25
 
 ## English

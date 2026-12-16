@@ -12,6 +12,8 @@ description: "Use for operating margin analysis (营业利润率) using operatin
 
 ## Example · 自测
 
+![营业利润率 · operating margin](example.svg)
+
 operatingProfit=15, revenue=100 → 0.15
 
 ## English

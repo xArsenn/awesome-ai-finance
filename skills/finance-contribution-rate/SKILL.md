@@ -12,6 +12,8 @@ description: "Use for contribution rate analysis (贡献率) using sales, variab
 
 ## Example · 自测
 
+![贡献率 · contribution rate](example.svg)
+
 sales=200, variableCosts=120 → 0.4
 
 ## English

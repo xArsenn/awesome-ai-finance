@@ -2,25 +2,49 @@
 
 # Awesome AI Finance
 
-[105 finance skills](skills/README.md) · 24 upstream projects
+English · [简体中文](README.zh-CN.md) · [105 skills](skills/README.md) · [24 projects](#tools)
 
-Try [three-way matching](skills/finance-three-way/SKILL.md) · [budget utilization](skills/finance-budget-usage/SKILL.md) · [bank reconciliation](skills/finance-bank-match/SKILL.md)
+A field notebook for finance teams working with AI. Start with a question, check the source data and arithmetic, then ask AI to explain the result.
 
-English · [简体中文](README.zh-CN.md) · [Web](index.html) · [JSON](resources.json) · [Contribute](CONTRIBUTING.md)
+## Field note 01 · Which team drove the overrun?
 
-A field guide to AI tools, data sources and verification tools for finance teams and developers. Every entry links to its upstream project.
+In this synthetic monthly report, teams spent **CNY 246,000** against a **230,000** budget. The breakdown reveals an offset hidden in the total.
 
-## Start with a task
+![Marketing +12,000 · Operations −4,000 · Engineering +5,000 · Pilot +3,000 CNY](figures/variance.svg)
 
-- **Monthly review** · Use the [sample CSV](budget.csv) and [walkthrough](demo.md) to compute variances before asking for commentary.
-- **Annual reports** · Find filings with EdgarTools, extract tables with Docling and use FinanceBench for grounding tests.
-- **Invoices** · Read with PaddleOCR, verify tax and invoice IDs manually, then check balance with Beancount.
+Marketing had the largest overrun. Operations saved 4,000, bringing the net overrun to **16,000**. Pilot had zero budget, so its percentage variance is undefined. Check the approval record for that expense.
+
+[Inspect the data](budget.csv) · [Run the SQL and draft a briefing](demo.md)
+
+## Method 02 · Try a skill
+
+Paste the [spend gap instructions](skills/finance-spend-gap/SKILL.md) into your assistant with the request below, or [install the skill](skills/README.md) in Codex.
+
+> Use $finance-spend-gap for Marketing this month. spend=62000, budget=50000, both in CNY. Show the arithmetic and identify evidence needed to explain the difference.
+
+**Cross-check**　62,000 − 50,000 = 12,000 CNY. Totals alone cannot establish the cause.
+
+| Area | Example | Formula |
+|---|---|---|
+| [Budget variance](skills/README.md#field-0) | [spend gap](skills/finance-spend-gap/SKILL.md) | spend-budget |
+| [Profitability](skills/README.md#field-1) | [profit bridge](skills/finance-profit-bridge/SKILL.md) | profitChange-salesChange+costChange+expenseChange |
+| [Cash and liquidity](skills/README.md#field-2) | [cash recon](skills/finance-cash-recon/SKILL.md) | closing-opening-operating-investing-financing-fx |
+| [Receivables and payables](skills/README.md#field-3) | [three way](skills/finance-three-way/SKILL.md) | billed-min(ordered,accepted)*unitPrice |
+| [Inventory and production](skills/README.md#field-4) | [count gap](skills/finance-count-gap/SKILL.md) | (counted-book)*unitCost |
+| [Customer economics](skills/README.md#field-5) | [nrr](skills/finance-nrr/SKILL.md) | (opening+expansion-contraction-churn)/opening |
+| [Close and controls](skills/README.md#field-6) | [bank match](skills/finance-bank-match/SKILL.md) | bank+inTransit-outstanding-adjustedLedger |
+
+<a id="tools"></a>
+
+## Toolkit 03 · Choose a research tool
 
 [Documents](#group-0) · [Accounting & FP&A](#group-1) · [Financial data](#group-2) · [Models & agents](#group-3) · [Quant research](#group-4) · [Benchmarks](#group-5)
 
+Locate a filing with EdgarTools, extract tables with Docling and recompute totals in DuckDB. Record the period, page and units for review.
+
 <a id="group-0"></a>
 
-## Documents
+### Documents
 
 - **[Docling](https://github.com/docling-project/docling)** — Convert annual reports to Markdown with tables
 - **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** — Read scanned invoices and spot-check decimal places
@@ -29,7 +53,7 @@ A field guide to AI tools, data sources and verification tools for finance teams
 
 <a id="group-1"></a>
 
-## Accounting & FP&A
+### Accounting & FP&A
 
 - **[PandasAI](https://github.com/Sinaptik-AI/pandas-ai)** — Ask questions about expense data and review generated code
 - **[DuckDB](https://github.com/duckdb/duckdb)** — Recompute totals across CSV files with SQL
@@ -38,7 +62,7 @@ A field guide to AI tools, data sources and verification tools for finance teams
 
 <a id="group-2"></a>
 
-## Financial data
+### Financial data
 
 - **[OpenBB](https://github.com/openbq-org/OpenBB)** — Connect research assistants to multiple data providers
 - **[AKShare](https://github.com/akfamily/akshare)** — Retrieve Chinese market data and check field units
@@ -47,7 +71,7 @@ A field guide to AI tools, data sources and verification tools for finance teams
 
 <a id="group-3"></a>
 
-## Models & agents
+### Models & agents
 
 - **[FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)** — Study financial language model training and adaptation
 - **[FinBERT](https://github.com/ProsusAI/finBERT)** — Classify sentiment in English financial headlines
@@ -57,7 +81,7 @@ A field guide to AI tools, data sources and verification tools for finance teams
 
 <a id="group-4"></a>
 
-## Quant research
+### Quant research
 
 - **[Qlib](https://github.com/microsoft/qlib)** — Organize factors and evaluate models across time periods
 - **[FinRL](https://github.com/AI4Finance-Foundation/FinRL)** — Experiment with reinforcement learning in simulated markets
@@ -66,10 +90,16 @@ A field guide to AI tools, data sources and verification tools for finance teams
 
 <a id="group-5"></a>
 
-## Benchmarks
+### Benchmarks
 
 - **[FinanceBench](https://github.com/patronus-ai/financebench)** — Check whether answers are grounded in corporate disclosures
 - **[FinQA](https://github.com/czyssrs/FinQA)** — Inspect arithmetic steps in financial question answering
 - **[TAT-QA](https://github.com/NExTplusplus/TAT-QA)** — Test questions requiring both tables and prose
 
-> For education and research. Use redacted samples and check licenses, data terms and API costs. Simulations do not predict returns. Open index.html locally to search.
+## Appendix · Reproduce and contribute
+
+[Download the archive](https://github.com/xArsenn/awesome-ai-finance/archive/refs/heads/main.zip), unzip and open index.html to search. Run node build.cjs to check examples and rebuild the catalog.
+
+[Skills](skills/README.md) · [JSON](resources.json) · [Contributing](CONTRIBUTING.md)
+
+Use redacted data and check provider licenses and costs. Sample tests cover the supplied inputs. Review results before using them in practice.

@@ -12,6 +12,8 @@ description: "Use for weighted cost analysis (加权平均单价) using openingV
 
 ## Example · 自测
 
+![加权平均单价 · weighted cost](example.svg)
+
 openingValue=100, receiptValue=200, openingQty=10, receiptQty=15 → 12
 
 ## English

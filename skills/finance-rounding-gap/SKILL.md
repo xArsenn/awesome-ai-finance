@@ -12,6 +12,8 @@ description: "Use for rounding gap analysis (舍入尾差) using roundedLines, r
 
 ## Example · 自测
 
+![舍入尾差 · rounding gap](example.svg)
+
 roundedLines=100.01, roundedTotal=100 → 0.01
 
 ## English

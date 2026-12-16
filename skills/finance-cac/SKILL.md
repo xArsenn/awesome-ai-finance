@@ -12,6 +12,8 @@ description: "Use for cac analysis (获客成本) using acquisitionSpend, newCus
 
 ## Example · 自测
 
+![获客成本 · cac](example.svg)
+
 acquisitionSpend=500, newCustomers=25 → 20
 
 ## English

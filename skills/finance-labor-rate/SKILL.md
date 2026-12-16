@@ -12,6 +12,8 @@ description: "Use for labor rate analysis (工资率差异) using rate, standard
 
 ## Example · 自测
 
+![工资率差异 · labor rate](example.svg)
+
 rate=25, standardRate=20, hours=40 → 200
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for profit bridge analysis (利润桥残差) using profitChang
 
 ## Example · 自测
 
+![利润桥残差 · profit bridge](example.svg)
+
 profitChange=20, salesChange=80, costChange=40, expenseChange=15 → -5
 
 ## English

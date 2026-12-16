@@ -12,6 +12,8 @@ description: "Use for absorption analysis (制造费用分配差额) using actua
 
 ## Example · 自测
 
+![制造费用分配差额 · absorption](example.svg)
+
 actualOverhead=520, rate=5, hours=100 → 20
 
 ## English

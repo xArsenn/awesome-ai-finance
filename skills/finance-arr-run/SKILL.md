@@ -12,6 +12,8 @@ description: "Use for arr run analysis (年化订阅规模) using mrr. Calculate
 
 ## Example · 自测
 
+![年化订阅规模 · arr run](example.svg)
+
 mrr=50 → 600
 
 ## English

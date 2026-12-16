@@ -12,6 +12,8 @@ description: "Use for machine cost analysis (机器小时成本) using machinePo
 
 ## Example · 自测
 
+![机器小时成本 · machine cost](example.svg)
+
 machinePool=600, machineHours=150 → 4
 
 ## English

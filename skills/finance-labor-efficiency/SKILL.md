@@ -12,6 +12,8 @@ description: "Use for labor efficiency analysis (工时效率差异) using hours
 
 ## Example · 自测
 
+![工时效率差异 · labor efficiency](example.svg)
+
 hours=42, allowedHours=40, standardRate=20 → 40
 
 ## English

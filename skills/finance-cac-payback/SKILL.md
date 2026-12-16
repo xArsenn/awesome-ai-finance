@@ -12,6 +12,8 @@ description: "Use for cac payback analysis (获客回收月数) using cac, month
 
 ## Example · 自测
 
+![获客回收月数 · cac payback](example.svg)
+
 cac=120, monthlyGrossProfitPerCustomer=20 → 6
 
 ## English

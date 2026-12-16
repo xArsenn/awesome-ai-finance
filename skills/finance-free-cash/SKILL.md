@@ -12,6 +12,8 @@ description: "Use for free cash analysis (自由现金流) using operatingCash, 
 
 ## Example · 自测
 
+![自由现金流 · free cash](example.svg)
+
 operatingCash=100, capexPaid=45 → 55
 
 ## English

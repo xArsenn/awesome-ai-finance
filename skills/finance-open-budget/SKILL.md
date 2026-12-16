@@ -12,6 +12,8 @@ description: "Use for open budget analysis (可用预算) using budget, paid, co
 
 ## Example · 自测
 
+![可用预算 · open budget](example.svg)
+
 budget=100, paid=40, committed=25 → 35
 
 ## English

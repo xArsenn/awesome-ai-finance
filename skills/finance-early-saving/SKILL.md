@@ -12,6 +12,8 @@ description: "Use for early saving analysis (提前付款净节约) using eligib
 
 ## Example · 自测
 
+![提前付款净节约 · early saving](example.svg)
+
 eligible=1000, discount=0.02, fees=5 → 15
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for weighted pipeline analysis (加权商机金额) using amou
 
 ## Example · 自测
 
+![加权商机金额 · weighted pipeline](example.svg)
+
 amount=800, probability=0.4 → 320
 
 ## English

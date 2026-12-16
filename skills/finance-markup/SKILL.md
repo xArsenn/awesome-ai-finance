@@ -12,6 +12,8 @@ description: "Use for markup analysis (成本加成率) using price, cost. Calcu
 
 ## Example · 自测
 
+![成本加成率 · markup](example.svg)
+
 price=125, cost=100 → 0.25
 
 ## English

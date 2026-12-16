@@ -12,6 +12,8 @@ description: "Use for subledger analysis (明细总账差异) using detailTotal,
 
 ## Example · 自测
 
+![明细总账差异 · subledger](example.svg)
+
 detailTotal=220, controlAccount=215 → 5
 
 ## English

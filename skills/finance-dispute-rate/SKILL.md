@@ -12,6 +12,8 @@ description: "Use for dispute rate analysis (争议款占比) using disputed, op
 
 ## Example · 自测
 
+![争议款占比 · dispute rate](example.svg)
+
 disputed=20, openBalance=200 → 0.1
 
 ## English

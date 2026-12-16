@@ -12,6 +12,8 @@ description: "Use for discount depth analysis (实际折扣率) using listPrice,
 
 ## Example · 自测
 
+![实际折扣率 · discount depth](example.svg)
+
 listPrice=100, netPrice=85 → 0.15
 
 ## English

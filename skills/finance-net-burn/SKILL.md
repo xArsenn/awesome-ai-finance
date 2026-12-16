@@ -12,6 +12,8 @@ description: "Use for net burn analysis (月净消耗) using monthlyPaid, monthl
 
 ## Example · 自测
 
+![月净消耗 · net burn](example.svg)
+
 monthlyPaid=90, monthlyReceived=65 → 25
 
 ## English

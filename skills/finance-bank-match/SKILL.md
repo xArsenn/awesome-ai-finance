@@ -12,6 +12,8 @@ description: "Use for bank match analysis (银行余额调节) using bank, inTra
 
 ## Example · 自测
 
+![银行余额调节 · bank match](example.svg)
+
 bank=100, inTransit=15, outstanding=5, adjustedLedger=110 → 0
 
 ## English

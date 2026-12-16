@@ -12,6 +12,8 @@ description: "Use for first pass analysis (一次合格率) using passedFirst, t
 
 ## Example · 自测
 
+![一次合格率 · first pass](example.svg)
+
 passedFirst=95, tested=100 → 0.95
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for current ratio analysis (流动比率) using currentAssets,
 
 ## Example · 自测
 
+![流动比率 · current ratio](example.svg)
+
 currentAssets=150, currentLiabilities=100 → 1.5
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for pipeline cover analysis (商机覆盖倍数) using qualifi
 
 ## Example · 自测
 
+![商机覆盖倍数 · pipeline cover](example.svg)
+
 qualifiedPipeline=300, remainingTarget=120 → 2.5
 
 ## English

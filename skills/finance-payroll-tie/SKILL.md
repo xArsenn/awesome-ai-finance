@@ -12,6 +12,8 @@ description: "Use for payroll tie analysis (工资实发核对) using gross, all
 
 ## Example · 自测
 
+![工资实发核对 · payroll tie](example.svg)
+
 gross=1000, allowances=50, deductions=120, bankPaid=930 → 0
 
 ## English

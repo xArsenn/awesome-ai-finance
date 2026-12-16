@@ -12,6 +12,8 @@ description: "Use for capacity use analysis (产能利用率) using usedHours, a
 
 ## Example · 自测
 
+![产能利用率 · capacity use](example.svg)
+
 usedHours=120, availableHours=160 → 0.75
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for material usage analysis (材料耗用差异) using used, a
 
 ## Example · 自测
 
+![材料耗用差异 · material usage](example.svg)
+
 used=105, allowed=100, standardCost=4 → 20
 
 ## English

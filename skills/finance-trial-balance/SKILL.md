@@ -12,6 +12,8 @@ description: "Use for trial balance analysis (试算平衡) using debits, credit
 
 ## Example · 自测
 
+![试算平衡 · trial balance](example.svg)
+
 debits=1000, credits=998 → 2
 
 ## English

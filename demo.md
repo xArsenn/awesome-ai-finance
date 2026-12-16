@@ -1,5 +1,7 @@
 # 月度费用分析 · Monthly expense review
 
+![variance](figures/variance.svg)
+
 使用虚构人民币数据 [budget.csv](budget.csv)。在项目目录启动 DuckDB，运行以下 SQL。  
 Open DuckDB in the project folder and run this query on the synthetic CNY data.
 

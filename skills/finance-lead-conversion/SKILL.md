@@ -12,6 +12,8 @@ description: "Use for lead conversion analysis (线索转化率) using converted
 
 ## Example · 自测
 
+![线索转化率 · lead conversion](example.svg)
+
 converted=12, qualified=60 → 0.2
 
 ## English

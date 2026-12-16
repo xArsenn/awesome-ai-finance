@@ -12,6 +12,8 @@ description: "Use for unit contribution analysis (单位贡献) using price, var
 
 ## Example · 自测
 
+![单位贡献 · unit contribution](example.svg)
+
 price=12, variableCost=7 → 5
 
 ## English

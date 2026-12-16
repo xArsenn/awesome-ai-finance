@@ -12,6 +12,8 @@ description: "Use for intercompany analysis (内部往来抵销差额) using ent
 
 ## Example · 自测
 
+![内部往来抵销差额 · intercompany](example.svg)
+
 entityAR=90, partnerAP=85 → 5
 
 ## English

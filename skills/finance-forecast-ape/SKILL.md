@@ -12,6 +12,8 @@ description: "Use for forecast ape analysis (单期绝对百分比误差) using 
 
 ## Example · 自测
 
+![单期绝对百分比误差 · forecast ape](example.svg)
+
 forecast=90, actual=100 → 0.1
 
 ## English

@@ -12,6 +12,8 @@ description: "Use for sales gap analysis (销售达成差额) using sales, targe
 
 ## Example · 自测
 
+![销售达成差额 · sales gap](example.svg)
+
 sales=90, target=100 → -10
 
 ## English

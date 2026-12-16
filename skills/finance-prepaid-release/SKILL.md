@@ -12,6 +12,8 @@ description: "Use for prepaid release analysis (预付费用月摊销) using rem
 
 ## Example · 自测
 
+![预付费用月摊销 · prepaid release](example.svg)
+
 remainingValue=600, remainingMonths=6 → 100
 
 ## English

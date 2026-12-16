@@ -12,6 +12,8 @@ description: "Use for cash close analysis (期末现金) using opening, inflows,
 
 ## Example · 自测
 
+![期末现金 · cash close](example.svg)
+
 opening=100, inflows=50, outflows=70 → 80
 
 ## English

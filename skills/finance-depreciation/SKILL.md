@@ -12,6 +12,8 @@ description: "Use for depreciation analysis (直线月折旧) using cost, residu
 
 ## Example · 自测
 
+![直线月折旧 · depreciation](example.svg)
+
 cost=1300, residual=100, usefulMonths=60 → 20
 
 ## English

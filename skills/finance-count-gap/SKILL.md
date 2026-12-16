@@ -12,6 +12,8 @@ description: "Use for count gap analysis (盘点差额金额) using counted, boo
 
 ## Example · 自测
 
+![盘点差额金额 · count gap](example.svg)
+
 counted=95, book=100, unitCost=6 → -30
 
 ## English

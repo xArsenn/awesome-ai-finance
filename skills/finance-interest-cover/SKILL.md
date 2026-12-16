@@ -12,6 +12,8 @@ description: "Use for interest cover analysis (利息保障倍数) using ebit, i
 
 ## Example · 自测
 
+![利息保障倍数 · interest cover](example.svg)
+
 ebit=120, interestExpense=30 → 4
 
 ## English

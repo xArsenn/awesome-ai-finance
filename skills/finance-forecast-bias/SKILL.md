@@ -12,6 +12,8 @@ description: "Use for forecast bias analysis (预测偏差) using forecast, actu
 
 ## Example · 自测
 
+![预测偏差 · forecast bias](example.svg)
+
 forecast=110, actual=90 → 20
 
 ## English

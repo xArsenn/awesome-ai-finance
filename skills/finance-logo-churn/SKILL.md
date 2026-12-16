@@ -12,6 +12,8 @@ description: "Use for logo churn analysis (客户流失率) using lostCustomers,
 
 ## Example · 自测
 
+![客户流失率 · logo churn](example.svg)
+
 lostCustomers=5, startCustomers=100 → 0.05
 
 ## English

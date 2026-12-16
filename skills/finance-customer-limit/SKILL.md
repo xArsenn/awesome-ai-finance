@@ -12,6 +12,8 @@ description: "Use for customer limit analysis (信用额度余量) using creditL
 
 ## Example · 自测
 
+![信用额度余量 · customer limit](example.svg)
+
 creditLimit=500, openAR=300, openOrders=150 → 50
 
 ## English

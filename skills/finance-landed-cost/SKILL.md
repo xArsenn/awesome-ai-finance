@@ -12,6 +12,8 @@ description: "Use for landed cost analysis (单位入库成本) using purchase, 
 
 ## Example · 自测
 
+![单位入库成本 · landed cost](example.svg)
+
 purchase=900, freight=70, handling=30, received=100 → 10
 
 ## English

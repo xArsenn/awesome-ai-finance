@@ -12,6 +12,8 @@ description: "Use for three way analysis (三单匹配超额) using billed, orde
 
 ## Example · 自测
 
+![三单匹配超额 · three way](example.svg)
+
 billed=100, ordered=12, accepted=9, unitPrice=10 → 10
 
 ## English

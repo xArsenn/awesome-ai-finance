@@ -12,6 +12,8 @@ description: "Use for repeat rate analysis (复购率) using repeatBuyers, buyer
 
 ## Example · 自测
 
+![复购率 · repeat rate](example.svg)
+
 repeatBuyers=20, buyers=80 → 0.25
 
 ## English

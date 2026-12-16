@@ -12,6 +12,8 @@ description: "Use for purchase variance analysis (采购价差) using cost, stan
 
 ## Example · 自测
 
+![采购价差 · purchase variance](example.svg)
+
 cost=8, standard=7, received=50 → 50
 
 ## English

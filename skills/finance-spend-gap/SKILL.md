@@ -12,6 +12,8 @@ description: "Use for spend gap analysis (费用超支) using spend, budget. Cal
 
 ## Example · 自测
 
+![费用超支 · spend gap](example.svg)
+
 spend=120, budget=100 → 20
 
 ## English

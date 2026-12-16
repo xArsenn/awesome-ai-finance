@@ -12,6 +12,8 @@ description: "Use for stock roll analysis (库存结余) using opening, received
 
 ## Example · 自测
 
+![库存结余 · stock roll](example.svg)
+
 opening=100, received=50, issued=40, scrapped=2 → 108
 
 ## English

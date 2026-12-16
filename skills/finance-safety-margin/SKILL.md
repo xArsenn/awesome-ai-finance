@@ -12,6 +12,8 @@ description: "Use for safety margin analysis (安全边际率) using sales, brea
 
 ## Example · 自测
 
+![安全边际率 · safety margin](example.svg)
+
 sales=200, breakEvenSales=150 → 0.25
 
 ## English

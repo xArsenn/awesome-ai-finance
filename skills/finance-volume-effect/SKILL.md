@@ -12,6 +12,8 @@ description: "Use for volume effect analysis (销量影响) using units, baseUni
 
 ## Example · 自测
 
+![销量影响 · volume effect](example.svg)
+
 units=40, baseUnits=50, basePrice=10 → -100
 
 ## English

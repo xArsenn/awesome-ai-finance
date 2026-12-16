@@ -12,6 +12,8 @@ description: "Use for grr analysis (毛收入留存) using opening, contraction,
 
 ## Example · 自测
 
+![毛收入留存 · grr](example.svg)
+
 opening=100, contraction=5, churn=10 → 0.85
 
 ## English

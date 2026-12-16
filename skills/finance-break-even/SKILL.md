@@ -12,6 +12,8 @@ description: "Use for break even analysis (盈亏平衡销量) using fixedCosts,
 
 ## Example · 自测
 
+![盈亏平衡销量 · break even](example.svg)
+
 fixedCosts=300, price=12, unitVariable=7 → 60
 
 ## English

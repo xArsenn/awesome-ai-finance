@@ -1,8 +1,9 @@
+const flow=require('./figures.cjs')
 const fs=require('fs'),assert=require('assert')
-let groups=[],cards=[],index=['# Finance Skills · 财务技能','Each folder works independently. Copy one folder into ~/.codex/skills/ and start a new session, or paste its instructions into your assistant. Use dummy data first.','将所需子目录复制到 ~/.codex/skills/ 后开启新会话，也可直接复制指令。示例：用 $finance-spend-gap 分析本月费用，spend=120，budget=100，单位万元。','Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金额和数量采用一致单位。']
+let groups=[],cards=[],index=['![Research notebook](../notebook.png)','# Finance Skills · 财务技能','Each folder works independently. Copy one folder into ~/.codex/skills/ and start a new session, or paste its instructions into your assistant. Use dummy data first.','将所需子目录复制到 ~/.codex/skills/ 后开启新会话，也可直接复制指令。示例：用 $finance-spend-gap 分析本月费用，spend=120，budget=100，单位万元。','Ratios use decimals. In the examples 0.25 means 25%. 比率按小数输入，金额和数量采用一致单位。']
 const names=new Set()
 for(const line of fs.readFileSync('metrics.txt','utf8').trim().split(/\r?\n/)){
-if(line.startsWith('#')){groups.push(line.slice(1));index.push('## '+line.slice(1).replace('|',' · '));continue}
+if(line.startsWith('#')){groups.push(line.slice(1));index.push('<a id="field-'+(groups.length-1)+'"></a>','## '+line.slice(1).replace('|',' · '));continue}
 const [id,title,formula,values,expected,check]=line.split(' ')
 const name='finance-'+id,dir='skills/'+name,en=id.replaceAll('-',' ')
 assert(!names.has(name)&&check);names.add(name)
@@ -14,6 +15,7 @@ const actual=Function(...fields,'min','max','abs','return '+formula)(...nums,Mat
 assert(Math.abs(actual-Number(expected))<1e-8,id)
 const sample=fields.map((k,i)=>k+'='+nums[i]).join(', ')
 fs.mkdirSync(dir,{recursive:true})
+flow(dir+'/example.svg',[['FORMULA',formula],['SUBSTITUTE',formula.replace(/[a-zA-Z][a-zA-Z0-9]*/g,k=>fields.includes(k)?(nums[fields.indexOf(k)]<0?'('+nums[fields.indexOf(k)]+')':nums[fields.indexOf(k)]):k)],['RESULT',expected]])
 fs.writeFileSync(dir+'/SKILL.md',`---
 name: ${name}
 description: "Use for ${en} analysis (${title}) using ${fields.join(', ')}. Calculate and reconcile the result for a finance review."
@@ -28,6 +30,8 @@ description: "Use for ${en} analysis (${title}) using ${fields.join(', ')}. Calc
 
 ## Example · 自测
 
+![${title} · ${en}](example.svg)
+
 ${sample} → ${expected}
 
 ## English
@@ -40,4 +44,3 @@ cards.push(['xArsenn/awesome-ai-finance/blob/main/'+dir+'/SKILL.md',title+' · '
 fs.writeFileSync('skills/README.md',index.join('\n\n').replaceAll('\n\n- ','\n- ')+'\n')
 console.log(cards.length,'examples passed')
 module.exports={groups,cards}
-
