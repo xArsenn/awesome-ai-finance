@@ -1,3 +1,5 @@
+![Awesome AI Finance — 105 Skills](cover.png)
+
 # Awesome AI Finance
 
 [105 finance skills](skills/README.md) · 24 upstream projects

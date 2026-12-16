@@ -1,3 +1,5 @@
+![Awesome AI Finance — 105 Skills](cover.png)
+
 # Awesome AI Finance
 
 [105 个财务技能](skills/README.md) · 24 个外部项目
