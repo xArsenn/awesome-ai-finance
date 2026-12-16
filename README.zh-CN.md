@@ -1,4 +1,4 @@
-![Awesome AI Finance — 105 Skills](cover.png)
+![Awesome AI Finance](cover.png)
 
 # Awesome AI Finance
 
