@@ -1,5 +1,9 @@
 # Awesome AI Finance
 
+[105 finance skills](skills/README.md) · 24 upstream projects
+
+Try [three-way matching](skills/finance-three-way/SKILL.md) · [budget utilization](skills/finance-budget-usage/SKILL.md) · [bank reconciliation](skills/finance-bank-match/SKILL.md)
+
 English · [简体中文](README.zh-CN.md) · [Web](index.html) · [JSON](resources.json) · [Contribute](CONTRIBUTING.md)
 
 A field guide to AI tools, data sources and verification tools for finance teams and developers. Every entry links to its upstream project.

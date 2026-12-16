@@ -1,5 +1,9 @@
 # Awesome AI Finance
 
+[105 个财务技能](skills/README.md) · 24 个外部项目
+
+试用 [三单匹配](skills/finance-three-way/SKILL.md) · [预算执行率](skills/finance-budget-usage/SKILL.md) · [银行余额调节](skills/finance-bank-match/SKILL.md)
+
 [English](README.md) · 简体中文 · [Web](index.html) · [JSON](resources.json) · [Contribute](CONTRIBUTING.md)
 
 为财务人员和开发者精选的 AI 工具、数据源和核验工具。每个条目都指向上游项目。

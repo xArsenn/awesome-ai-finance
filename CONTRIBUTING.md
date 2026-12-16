@@ -6,3 +6,4 @@ Edit resources.json with one entry per line. Each array contains GitHub owner/re
 
 Run node build.cjs and commit both READMEs and index.html. No dependencies.
 运行 node build.cjs 并提交生成的两个 README 和网页。无需安装依赖。
+For skills, edit metrics.txt and run node build.cjs. Each row contains a slug, Chinese title, formula, comma-separated inputs in first occurrence order, expected result and review check. Review formula changes before running the build.
