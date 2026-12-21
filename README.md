@@ -68,6 +68,7 @@ Locate a filing with EdgarTools, extract tables with Docling and recompute total
 - **[AKShare](https://github.com/akfamily/akshare)** — Retrieve Chinese market data and check field units
 - **[EdgarTools](https://github.com/dgunning/edgartools)** — Read SEC filings and XBRL facts by issuer and period
 - **[yfinance](https://github.com/ranaroussi/yfinance)** — Prototype with historical Yahoo Finance data subject to usage terms
+- **[AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata)** — Free remote MCP for Korean equities: confirmed closes, DART disclosures and earnings, no API key
 
 <a id="group-3"></a>
 
